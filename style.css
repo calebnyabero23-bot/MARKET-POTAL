@@ -1,0 +1,110 @@
+:root {
+    --gold-bg: #B59A5B;
+    --green-nav: #00A651;
+    --teal: #1BBC9B;
+    --text-gold: #8a7310;
+    --light-blue-bg: #E8F0FE;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+
+body { background-color: var(--light-blue-bg); }
+
+/* TOP NAVIGATION */
+.top-nav {
+    background: var(--gold-bg);
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#menu-toggle { background: none; border: none; color: white; font-size: 30px; cursor: pointer; }
+.avatar-circle { width: 42px; height: 42px; border-radius: 50%; border: 2px solid #fff; }
+
+/* SUB HEADER (DASHBOARD TITLE) */
+.sub-header { background: #fff; padding: 15px 20px; border-bottom: 1px solid #ddd; }
+.sub-header h1 { font-size: 20px; color: #444; font-weight: 500; }
+
+/* MAIN CONTENT SCALING */
+.main-content { padding: 15px; width: 100%; }
+
+/* CARDS - This fixes the "diminished" look */
+.content-card {
+    background: #fff;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    width: 100%; /* Ensures it fills the screen width */
+}
+
+.card-header {
+    background: var(--gold-bg);
+    color: white;
+    padding: 12px 15px;
+    font-weight: bold;
+    font-size: 18px; /* Larger font */
+}
+
+.card-body { padding: 20px 15px; }
+
+/* INFO GROUPS */
+.info-group { margin-bottom: 18px; }
+.info-group label {
+    display: block;
+    font-weight: 800; /* Extra bold like original */
+    font-size: 16px;
+    color: #000;
+    margin-bottom: 4px;
+}
+.val { font-size: 15px; min-height: 1.2em; font-weight: 600; }
+.gold-text { color: var(--text-gold); }
+
+/* BUTTONS */
+.btn-action {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px 0;
+}
+.teal { background: var(--teal); }
+
+/* TABLE FIX */
+.table-container { overflow-x: auto; }
+.portal-table { width: 100%; border-collapse: collapse; }
+.portal-table th { background: #000; color: #fff; text-align: left; padding: 12px; font-size: 14px; }
+.empty-row { text-align: center; padding: 40px; color: #ff0000; font-weight: bold; }
+
+/* SIDEBAR DRAWER */
+.sidebar {
+    position: fixed;
+    top: 60px;
+    left: -100%;
+    width: 280px;
+    height: calc(100vh - 60px);
+    background: var(--green-nav);
+    transition: 0.3s;
+    z-index: 999;
+    overflow-y: auto;
+}
+.sidebar.active { left: 0; }
+
+/* FOOTER */
+.main-footer { text-align: center; padding: 30px; font-size: 14px; color: #777; }
+.blue-text { color: #3498db; }
+
+/* RESPONSIVE TWEAKS */
+@media (max-width: 480px) {
+    .card-header { font-size: 16px; }
+    .info-group label { font-size: 15px; }
+    .sidebar { width: 85%; }
+}

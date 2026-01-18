@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <div id="portal-page">
+        <header class="top-nav">
+            <div class="nav-left">
+                <button id="menu-toggle"><i class='bx bx-menu'></i></button>
+            </div>
+            <div class="nav-right">
+                <img src="https://via.placeholder.com/40" class="avatar-circle">
+            </div>
+        </header>
+
+        <div class="sub-header">
+            <h1>Dashboard</h1>
+        </div>
+
+        <aside class="sidebar" id="sidebar">
+            <nav class="sidebar-scroll">
+                <div class="nav-section">
+                    <p class="nav-label">DASHBOARD</p>
+                    <button class="nav-link active"><i class='bx bxs-user'></i> Personal Profile</button>
+                </div>
+                <div class="nav-section">
+                    <p class="nav-label">ACADEMICS</p>
+                    <button class="nav-link"><i class='bx bxs-spreadsheet'></i> Registration <i class='bx bx-chevron-down' style="margin-left:auto"></i></button>
+                    <button class="nav-link"><i class='bx bx-transfer-alt'></i> Academic Requisition</button>
+                    <button class="nav-link"><i class='bx bxs-movie-play'></i> Course Evaluation</button>
+                    <button class="nav-link"><i class='bx bxs-lock-open'></i> Clearance Request</button>
+                    <button class="nav-link"><i class='bx bxs-registered'></i> Student Entry Survey</button>
+                </div>
+                <div class="nav-section">
+                    <p class="nav-label">FINANCIALS</p>
+                    <button class="nav-link"><i class='bx bxs-bank'></i> Fee Structure</button>
+                    <button class="nav-link"><i class='bx bxs-spreadsheet'></i> Household Statement</button>
+                    <button class="nav-link"><i class='bx bxs-spreadsheet'></i> Accomodation Statement</button>
+                    <button class="nav-link"><i class='bx bxs-folder-open'></i> Receipts</button>
+                </div>
+                </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-card">
+                <div class="card-header">Basic information</div>
+                <div class="card-body center-content">
+                    <div class="profile-image-container">
+                        <img src="https://via.placeholder.com/150" alt="Profile">
+                    </div>
+                    <div class="info-group">
+                        <label>Reg. No</label>
+                        <div class="val gold-text"></div>
+                    </div>
+                    <div class="info-group">
+                        <label>Name</label>
+                        <div class="val gold-text"></div>
+                    </div>
+                    <div class="info-group"><label>ID No</label><div class="val"></div></div>
+                    <div class="info-group"><label>Gender</label><div class="val"></div></div>
+                    <div class="info-group"><label>Address</label><div class="val"></div></div>
+                    <div class="info-group"><label>Email</label><div class="val gold-text"></div></div>
+                    <div class="info-group"><label>Date Of Birth</label><div class="val gold-text"></div></div>
+                    <div class="info-group"><label>Campus</label><div class="val gold-text">100</div></div>
+                    
+                    <button class="btn-action teal">Get Academic Calendar</button>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="card-header">Academic Information</div>
+                <div class="card-body">
+                    <div class="info-group">
+                        <label>Current Programme</label>
+                        <div class="val gold-text"></div>
+                    </div>
+                    <div class="info-group"><label>Attempted Units</label><div class="val gold-text"></div></div>
+                    <div class="info-group"><label>Registered Units</label><div class="val gold-text"></div></div>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="card-header">Fee Payment</div>
+                <div class="card-body">
+                    <div class="info-group"><label>Fee Balance</label><div class="val gold-text"></div></div>
+                    <div class="info-group"><label>Household Amount</label><div class="val gold-text"></div></div>
+                    <button class="btn-action teal">Make Payment</button>
+                    <a href="#" class="link-blue">Already Paid?</a>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="card-header">Important Documents</div>
+                <div class="table-container">
+                    <table class="portal-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>File Name</th>
+                                <th>Remarks</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="4" class="empty-row">No Internal Memos found</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="card-header">Quick Links</div>
+                <div class="card-body">
+                    <ul class="quick-links">
+                        <li><a href="#"><i class='bx bx-link-external'></i> Go to E-Learning</a></li>
+                        <li><a href="#"><i class='bx bx-link-external'></i> University Website</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <footer class="main-footer">
+                2026 © Designed by <span class="blue-text">DSL Systems</span>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
